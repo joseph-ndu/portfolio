@@ -1,0 +1,38 @@
+@media (max-width: 768px) {
+   @layer components {
+      #intro {
+         flex-direction: column-reverse;
+      }
+
+      #skills,
+      #projects {
+         display: flex;
+         flex-direction: column;
+      }
+
+      #skill_logos {
+         grid-template-columns: repeat(3, 1fr);
+      }
+
+      #vs_logo, #resp_logo {
+         display: none;
+      }
+
+      #bio {
+         flex-direction: column;
+      }
+
+      #about {
+         text-wrap: wrap;
+         width: 100%;
+      }
+
+      #contact {
+         width: 100%;
+      }
+
+      #bio hr {
+         display: none;
+      }
+   }
+}

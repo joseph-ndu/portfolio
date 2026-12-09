@@ -1,0 +1,373 @@
+@layer components {
+   #home {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+   }
+
+   #intro {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      background-image: linear-gradient(35deg, var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--accent_color), var(--accent_color__light), #fff, var(--accent_color__light), var(--accent_color), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background));
+   }
+
+   #intro_sec_one {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+   }
+
+   #availability {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--accent_light_trans);
+      border-radius: var(--border_radius__little);
+      padding: calc(var(--elem_padding) * 0.6) var(--elem_padding);
+   }
+
+   .avail_status {
+      background-color: var(--avail_status_col);
+   }
+
+   .dev_name {
+      background-image: linear-gradient(45deg, var(--accent_color), var(--accent_color__light));
+      color: transparent;
+      background-clip: text;
+   }
+
+   .con_button_parent {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+   }
+
+   #view_projects, #intro_contact {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+   }
+
+   #intro_contact {
+      background-color: var(--background);
+      border: var(--border_wdth) solid var(--accent_color);
+   }
+
+   #socials {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+   }
+
+   #socials li, #socials a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+   }
+
+   #socials li {
+      background-color: var(--accent_light_trans);
+      padding: var(--gap);
+      border-radius: calc(var(--border_radius__large) / 2);
+   }
+
+   #socials svg {
+      background-color: var(--background);
+   }
+
+   #socials a:hover {
+      filter: none;
+   }
+
+   #socials a:active {
+      filter: none;
+   }
+
+   #dev_image {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 100%;
+   }
+
+   #dev_image img {
+      border-radius: var(--border_radius__large);
+   }
+
+   #skills,
+   #projects {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      place-content: start;
+      border-radius: var(--border_radius__medium);
+   }
+
+   #skill_intro,
+   #project_intro {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+   }
+
+   :is(#skill_intro, #project_intro)::before {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-color: var(--accent_color__light);
+      height: 28%;
+      width: var(--bullet_width);
+      border-radius: var(--border_radius__little);
+   }
+
+   #skill_logos {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto;
+      place-content: center;
+   }
+
+   .logo_parent {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      border-radius: var(--border_radius__little);
+      overflow: hidden;
+   }
+
+   .logo_parent img {
+      min-width: 3rem;
+   }
+
+   :is(.logo_parent, .project_parent) img {
+      display: block;
+   }
+
+   #project_list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: 1fr;
+      overflow-x: auto;
+   }
+
+   .project_parent {
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: 2fr 1fr;
+      border-radius: var(--border_radius__little);
+   }
+
+   .img_parent img {
+      border-radius: var(--border_radius__little) var(--border_radius__little) 0 0;
+      min-width: 20rem;
+   }
+
+   .text_parent {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+   }
+
+   .text_parent a {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent_color__light);
+   }
+
+   #bio {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: space-between;
+      overflow: hidden;
+   }
+
+   #about {
+      position: relative;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+   }
+
+   #about section,
+   #contact {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      text-align: left;
+   }
+
+   #contact a {
+      color: var(--accent_color__light);
+   }
+
+   #contact a:hover {
+      text-decoration: underline;
+   }
+
+   #contact a:active {
+      text-decoration: underline;
+   }
+}
+
+@layer utilities {
+   #home {
+      gap: calc(var(--gap) * 2);
+      padding: var(--little_padding) var(--padding);
+      width: 100%;
+      height: auto;
+   }
+
+   #intro,
+   #skills,
+   #skill_intro,
+   #projects {
+      gap: var(--gap);
+      width: 100%;
+      height: 100%;
+   }
+
+   #intro_sec_one {
+      gap: var(--gap);
+      width: 100%;
+      height: 100%;
+   }
+
+   #availability {
+      gap: var(--gap);
+   }
+
+   .avail_status {
+      width: var(--avail_status_width);
+      height: var(--avail_status_width);
+      border-radius: 100%;
+   }
+
+   .con_button_parent {
+      gap: var(--gap);
+   }
+
+   #view_projects, #intro_contact {
+      gap: calc(var(--gap) / 2);
+   }
+
+   #socials {
+      gap: var(--gap);
+   }
+
+   #dev_image,
+   #dev_image div {
+      width: 100%;
+      height: 100%;
+   }
+
+   #dev_image img {
+      width: auto;
+      height: clamp(18rem, 20vw + 2rem, 28rem);
+   }
+
+   #skills {
+      gap: var(--gap);
+      padding: var(--little_padding);
+   }
+
+   #skill_intro,
+   #project_intro {
+      height: fit-content;
+      gap: var(--gap);
+      padding-left: calc(var(--bullet_width) + var(--gap));
+   }
+
+   #skill_logos {
+      gap: var(--gap);
+   }
+
+   .logo_parent,
+   .project_parent {
+      gap: calc(var(--gap) / 2);
+      padding: var(--little_padding) var(--padding);
+      width: 100%;
+      height: auto;
+   }
+
+   .logo_parent img {
+      max-width: 80%;
+      height: auto;
+   }
+
+   #project_list {
+      gap: var(--gap);
+   }
+
+   .project_parent {
+      padding: var(--little_padding) !important;
+   }
+
+   .img_parent {
+      height: 100%;
+   }
+
+   .img_parent img {
+      width: 100%;
+      height: 100%;
+   }
+
+   .text_parent {
+      gap: calc(var(--gap) / 2);
+   }
+
+   .text_parent a {
+      gap: var(--gap);
+   }
+
+   #bio {
+      width: 100%;
+      gap: var(--gap);
+   }
+
+   #about {
+      width: 120%;
+      gap: var(--gap);
+   }
+
+   #contact {
+      width: 80%;
+      gap: var(--gap);
+   }
+
+   #about img {
+      max-width: 40%;
+      height: auto;
+      border-radius: var(--border_radius__medium);
+   }
+
+   #about section {
+      gap: var(--gap);
+   }
+
+   #bio hr {
+      align-self: center;
+      width: auto;
+      min-height: clamp(10rem, 13vw + 1rem, 15rem);
+      margin: 0 var(--padding);
+   }
+}

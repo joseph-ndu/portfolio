@@ -1,0 +1,102 @@
+@font-face {
+   font-family: "Inter";
+   src: url("../Inter/Inter-VariableFont_opsz,wght.ttf");
+}
+
+@layer reset, base, components, utilities;
+
+@layer reset {
+   * {
+      margin: 0;
+      box-sizing: border-box;
+      z-index: 0;
+   }
+}
+
+@layer base {
+   :root {
+      --background: #000;
+      --accent_color: #500c64;
+      --accent_color__light: #8e48a3;
+      --accent_light_trans: rgba(142, 72, 163, 0.1);
+      --font: "Inter", sans-serif;
+      --font_color: #f3f3f3;
+      --avail_status_col: #1ba708;
+      --font_size_one: clamp(1.6rem, 1.8vw + 0.7rem, 4rem);
+      --font_size_two: clamp(1.4rem, 1.45vw + 0.35rem, 3.3rem);
+      --font_size_three: clamp(1rem, 1.2vw + 0.2rem, 2.8rem);
+      --padding: clamp(2rem, 2.5vw + 0.5rem, 4rem);
+      --little_padding: clamp(0.8rem, 1vw + 0.4rem, 2.2rem);
+      --elem_padding: clamp(0.2rem, 0.4vw + 0.2rem, 0.9rem);
+      --gap: clamp(0.4rem, 0.5vw + 0.3rem, 1.2rem);
+      --border_radius__large: clamp(6.5rem, 7.5vw + 0.5rem, 10rem);
+      --border_radius__medium: clamp(1.2rem, 1.8vw + 0.5rem, 4rem);
+      --border_radius__little: clamp(0.4rem, 0.5vw + 0.2rem, 1.2rem);
+      --avail_status_width: clamp(0.6rem, 0.7vw + 0.2rem, 1rem);
+      --bullet_width: clamp(0.4rem, 0.5vw + 0.2rem, 0.9rem);
+      --blur: clamp(0.65rem, 2vw, 1.5rem);
+      --border_wdth: clamp(0.055rem, 0.15vw + 0.02rem, 0.7rem);
+   }
+
+   body {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      background-color: var(--background);
+      color: var(--font_color);
+      font-family: var(--font);
+      font-display: swap;
+      font-size: var(--font_size_three);
+      width: 100vw;
+      height: auto;
+      overflow-x: hidden;
+      overflow-y: auto;
+      gap: calc(var(--gap) * 2);
+   }
+
+   h1 {
+      font-size: var(--font_size_one);
+   }
+
+   h2 {
+      font-size: var(--font_size_two);
+   }
+
+   button {
+      font-family: var(--font);
+      font-display: swap;
+      font-size: var(--font_size_three);
+      color: var(--font_color);
+      background-color: var(--accent_color);
+      border: none;
+      border-radius: var(--border_radius__little);
+      padding: calc(var(--elem_padding) / 2.5);
+   }
+
+   a {
+      text-decoration: none;
+   }
+
+   button,
+   a {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: calc(var(--gap) / 2);
+   }
+
+   ul {
+      list-style: none;
+      padding: 0;
+   }
+
+   :is(button, a, li):hover {
+      filter: brightness(1.25);
+   }
+
+   :is(button, a, li):active {
+      filter: brightness(1.5);
+   }
+}

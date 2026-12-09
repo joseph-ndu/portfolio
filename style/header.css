@@ -1,0 +1,71 @@
+@layer components {
+   #header {
+      position: sticky;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var(--background);
+   }
+
+   #logo {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+   }
+
+   .logo {
+      font-size: calc(var(--font_size_one) * 2);
+      font-weight: 800;
+      color: var(--accent_color);
+   }
+
+   .logo_text {
+      background-image: linear-gradient(90deg, var(--accent_color), var(--accent_color__light), var(--accent_color));
+      color: transparent;
+      background-clip: text;
+   }
+
+   #navigation {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+   }
+
+   #navigation a {
+      color: var(--font_color);
+   }
+}
+
+@layer utilities {
+   #header {
+      top: 0;
+      right: 0;
+      width: 100%;
+      padding: var(--little_padding) var(--padding);
+      gap: var(--gap);
+      z-index: 50;
+   }
+
+   #logo {
+      gap: var(--gap);
+   }
+
+   #navigation {
+      gap: var(--gap);
+   }
+}
+
+@media (max-width: 768px) {
+   @layer components {
+      #header {
+         flex-direction: column;
+      }
+
+      #logo {
+         align-self: flex-start;
+      }
+   }
+}

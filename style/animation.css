@@ -1,0 +1,33 @@
+@keyframes animate_border {
+   0% {
+      background: linear-gradient(var(--background), var(--background)) padding-box, radial-gradient(var(--font_color), var(--accent_color__light), var(--accent_color), var(--background)) border-box;
+   }
+
+   12.5% {
+      background: none;
+   }
+
+   25% {
+      background: linear-gradient(var(--background), var(--background)) padding-box, radial-gradient(var(--background), var(--font_color), var(--accent_color__light), var(--accent_color)) border-box;
+   }
+
+   37.5% {
+      background: none;
+   }
+
+   50% {
+      background: linear-gradient(var(--background), var(--background)) padding-box, radial-gradient(var(--accent_color), var(--background), var(--font_color), var(--accent_color__light)) border-box;
+   }
+
+   62.5% {
+      background: none;
+   }
+
+   75% {
+      background: linear-gradient(var(--background), var(--background)) padding-box, radial-gradient(var(--accent_color__light), var(--accent_color), var(--background), var(--font_color)) border-box;
+   }
+
+   87.5% {
+      background: none;
+   }
+}
