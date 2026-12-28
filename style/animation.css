@@ -1,0 +1,97 @@
+@keyframes bounce {
+
+   0%,
+   100% {
+      transform: none;
+   }
+
+   3.33% {
+      transform: translateY(var(--gap));
+   }
+
+   6.66% {
+      transform: none;
+   }
+
+   9.99% {
+      transform: translateY(var(--gap));
+   }
+
+   13.32% {
+      transform: none;
+   }
+
+   16.65% {
+      transform: translateY(var(--gap));
+   }
+
+   20% {
+      transform: none;
+   }
+}
+
+@keyframes reveal {
+   from {
+      transform: translateY(20vh);
+   }
+
+   to {
+      transform: translateY(0);
+   }
+}
+
+@property --border-color-1 {
+   syntax: "<color>";
+   inherits: false;
+   initial-value: #ffffff;
+}
+
+@property --border-color-2 {
+   syntax: "<color>";
+   inherits: false;
+   initial-value: #a0a0a0;
+}
+
+@property --border-color-3 {
+   syntax: "<color>";
+   inherits: false;
+   initial-value: #555555;
+}
+
+@property --border-color-4 {
+   syntax: "<color>";
+   inherits: false;
+   initial-value: #000000;
+}
+
+@keyframes animate_border {
+
+   0%,
+   100% {
+      --border-color-1: var(--font_color);
+      --border-color-2: var(--accent_color__light);
+      --border-color-3: var(--accent_color);
+      --border-color-4: var(--background);
+   }
+
+   25% {
+      --border-color-1: var(--background);
+      --border-color-2: var(--font_color);
+      --border-color-3: var(--accent_color__light);
+      --border-color-4: var(--accent_color);
+   }
+
+   50% {
+      --border-color-1: var(--accent_color);
+      --border-color-2: var(--background);
+      --border-color-3: var(--font_color);
+      --border-color-4: var(--accent_color__light);
+   }
+
+   75% {
+      --border-color-1: var(--accent_color__light);
+      --border-color-2: var(--accent_color);
+      --border-color-3: var(--background);
+      --border-color-4: var(--font_color);
+   }
+}

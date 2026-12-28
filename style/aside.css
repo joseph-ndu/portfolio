@@ -1,0 +1,20 @@
+aside {
+   position: fixed;
+   right: 5%;
+   bottom: 10%;
+   background: none;
+   border: none;
+   z-index: 10;
+   cursor: default;
+   padding: 0;
+   animation: bounce 8000ms 4000ms ease infinite forwards;
+}
+
+aside button {
+   font-size: var(--font_size_two);
+   text-align: center;
+   background-color: var(--accent_color__light);
+   border-radius: var(--border_radius__medium);
+   cursor: pointer;
+   padding: var(--gap) calc(var(--padding) / 1.8);
+}

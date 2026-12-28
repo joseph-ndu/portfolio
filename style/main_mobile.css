@@ -1,0 +1,59 @@
+@media (max-width: 768px) {
+   @layer components {
+      #intro {
+         flex-direction: column-reverse;
+      }
+
+      #skills,
+      #projects {
+         display: flex;
+         flex-direction: column;
+      }
+
+      #skill_logos,
+      .appended_skills {
+         grid-template-columns: repeat(3, 1fr);
+      }
+
+      .appended_projects,
+      .appended_projects .project_parent {
+         display: flex;
+         flex-direction: column;
+         justify-content: flex-start;
+         align-items: flex-start;
+      }
+
+      .appended_projects .img_parent {
+         display: none;
+      }
+
+      #vs_logo,
+      #resp_logo {
+         display: none;
+      }
+
+      #bio {
+         flex-direction: column;
+         gap: calc(var(--gap) * 2);
+      }
+
+      #about {
+         flex-direction: column;
+         text-wrap: break-word;
+      }
+
+      #bio hr {
+         display: none;
+      }
+   }
+
+   @layer utilities {
+      #about {
+         width: 100%;
+      }
+
+      #contact {
+         width: 100%;
+      }
+   }
+}

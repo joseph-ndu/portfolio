@@ -1,0 +1,298 @@
+@layer components {
+   #home {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      z-index: 1;
+   }
+
+   #intro {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      background-image: linear-gradient(35deg, var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--accent_color), var(--accent_color__light), #fff, var(--accent_color__light), var(--accent_color), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background), var(--background));
+   }
+
+   #intro_sec_one {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+   }
+
+   #availability {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--accent_light_trans);
+      border-radius: var(--border_radius__little);
+      padding: calc(var(--elem_padding) * 0.6) var(--elem_padding);
+   }
+
+   .avail_status {
+      background-color: var(--avail_status_col);
+   }
+
+   .dev_name {
+      background-image: linear-gradient(45deg, var(--accent_color), var(--accent_color__light));
+      color: transparent;
+      background-clip: text;
+   }
+
+   .con_button_parent {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+   }
+
+   #view_projects,
+   #intro_contact {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+   }
+
+   #intro_contact {
+      background-color: var(--background);
+      border: var(--border_wdth) solid var(--accent_color);
+   }
+
+   #socials {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+   }
+
+   #socials li,
+   #socials a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+   }
+
+   #socials li {
+      background-color: var(--accent_light_trans);
+      padding: var(--gap);
+      border-radius: calc(var(--border_radius__large) / 2);
+   }
+
+   #socials svg {
+      background-color: var(--background);
+   }
+
+   #socials a:hover {
+      filter: none;
+   }
+
+   #socials a:active {
+      filter: none;
+   }
+
+   #dev_image {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 100%;
+   }
+
+   #dev_image img {
+      border-radius: var(--border_radius__large);
+   }
+
+   #skills,
+   #projects {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      place-content: start;
+      border-radius: var(--border_radius__medium);
+   }
+
+   #skill_intro,
+   #project_intro {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+   }
+
+   :is(#skill_intro, #project_intro)::before {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-color: var(--accent_color__light);
+      height: 28%;
+      width: var(--bullet_width);
+      border-radius: var(--border_radius__little);
+   }
+
+   #skill_logos,
+   .appended_skills {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto;
+      place-content: center;
+   }
+
+   #appended_skills_parent,
+   #appended_projects_parent {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      position: fixed;
+      background-color: var(--background);
+      border-radius: var(--border_radius__little);
+      transform: translate(-50%, -50%);
+      z-index: 200;
+      overflow-y: auto;
+   }
+
+   .logo_parent {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      border-radius: var(--border_radius__little);
+      overflow: hidden;
+   }
+
+   .logo_parent img {
+      min-width: 3rem;
+   }
+
+   :is(.logo_parent, .project_parent) img {
+      display: block;
+   }
+
+   #project_list,
+   .appended_projects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: 1fr;
+      overflow-x: auto;
+   }
+
+   .appended_projects {
+      grid-auto-rows: 1fr !important;
+      overflow: hidden;
+   }
+
+   .project_parent {
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: 2fr 1fr;
+      border-radius: var(--border_radius__little);
+   }
+
+   .img_parent img {
+      border-radius: var(--border_radius__little) var(--border_radius__little) 0 0;
+      min-width: 20rem;
+   }
+
+   .text_parent {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+   }
+
+   .text_parent a {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent_color__light);
+   }
+
+   #bio {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: space-between;
+      overflow: hidden;
+   }
+
+   #about {
+      position: relative;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+   }
+
+   #about section,
+   #contact {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      text-align: left;
+   }
+
+   #contact a {
+      color: var(--accent_color__light);
+   }
+
+   #contact a:hover {
+      text-decoration: underline;
+   }
+
+   #contact a:active {
+      text-decoration: underline;
+   }
+
+   #home:before,
+   #bio:before {
+      content: "";
+      position: absolute;
+      background-image: radial-gradient(var(--background), var(--background), var(--background), var(--accent_color), var(--accent_color__light));
+      border-radius: 100%;
+      z-index: 0;
+   }
+
+   #home:before {
+      top: 60%;
+      left: 17%;
+      width: clamp(15rem, 22vw + 1rem, 30rem);
+      height: clamp(15rem, 22vw + 1rem, 30rem);
+   }
+
+   #bio:before {
+      bottom: 0%;
+      right: 12%;
+      width: clamp(8rem, 17vw + 1rem, 25rem);
+      height: clamp(8rem, 17vw + 1rem, 25rem);
+   }
+}
+
+.contact_link_two {
+   margin-left: calc(var(--gap) / 1.7);
+}
+
+.businessCard a {
+   color: var(--accent_color__light);
+}
+
+.businessCard a:hover {
+   text-decoration: underline;
+}
+
+#skills,
+#projects,
+#bio {
+   animation: reveal linear both;
+   animation-timeline: view();
+   animation-range: entry 0% entry 100%;
+}

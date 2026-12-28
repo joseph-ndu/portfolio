@@ -1,0 +1,154 @@
+@layer utilities {
+   #home {
+      gap: calc(var(--gap) * 2);
+      padding: var(--little_padding) calc(var(--padding) / 1.5);
+      width: 100%;
+      height: auto;
+   }
+
+   #intro,
+   #skills,
+   #skill_intro,
+   #projects {
+      gap: var(--gap);
+      width: 100%;
+      height: 100%;
+   }
+
+   #intro_sec_one {
+      gap: var(--gap);
+      width: 100%;
+      height: 100%;
+   }
+
+   #availability {
+      gap: var(--gap);
+   }
+
+   .avail_status {
+      width: var(--avail_status_width);
+      height: var(--avail_status_width);
+      border-radius: 100%;
+   }
+
+   .con_button_parent {
+      gap: var(--gap);
+   }
+
+   #view_projects,
+   #intro_contact {
+      gap: calc(var(--gap) / 2);
+   }
+
+   #socials {
+      gap: var(--gap);
+   }
+
+   #dev_image {
+      width: 100%;
+      height: 100%;
+   }
+
+   #dev_image img {
+      width: auto;
+      height: clamp(15rem, 20vw + 2rem, 28rem);
+   }
+
+   #skills {
+      gap: var(--gap);
+      padding: var(--little_padding);
+   }
+
+   #skill_intro,
+   #project_intro {
+      height: fit-content;
+      gap: var(--gap);
+      padding-left: calc(var(--bullet_width) + var(--gap));
+   }
+
+   #appended_skills_parent,
+   #appended_projects_parent {
+      top: 50%;
+      left: 50%;
+      gap: calc(var(--gap) * 2);
+      padding: clamp(0.4rem, 2.5vw + 0.5rem, 4rem);
+      width: clamp(300px, 80%, 850px);
+      max-height: 70vh;
+   }
+
+   #skill_logos,
+   .appended_skills {
+      gap: var(--gap);
+   }
+
+   .logo_parent,
+   .project_parent {
+      gap: calc(var(--gap) / 2);
+      padding: var(--little_padding) var(--padding);
+      width: 100%;
+      height: auto;
+   }
+
+   .logo_parent img {
+      max-width: 80%;
+      height: auto;
+   }
+
+   #project_list,
+   .appended_projects {
+      gap: var(--gap);
+   }
+
+   .project_parent {
+      padding: var(--little_padding) !important;
+   }
+
+   .img_parent {
+      height: 100%;
+   }
+
+   .img_parent img {
+      width: 100%;
+      height: 100%;
+   }
+
+   .text_parent {
+      gap: calc(var(--gap) / 2);
+   }
+
+   .text_parent a {
+      gap: var(--gap);
+   }
+
+   #bio {
+      width: 100%;
+      gap: var(--gap);
+   }
+
+   #about {
+      width: 120%;
+      gap: var(--gap);
+   }
+
+   #contact {
+      width: 80%;
+      gap: var(--gap);
+   }
+
+   #about img {
+      max-width: 40%;
+      height: auto;
+      border-radius: var(--border_radius__medium);
+   }
+
+   #about section {
+      gap: var(--gap);
+   }
+
+   #bio hr {
+      align-self: center;
+      width: auto;
+      min-height: clamp(10rem, 13vw + 1rem, 15rem);
+      margin: 0 var(--padding);
+   }
+}
