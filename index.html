@@ -5,14 +5,33 @@
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>Portfolio - Nduonyi Joseph</title>
+   <link rel="icon" type="image/png" href="./assets/portfolio_icon.png">
+
+   <meta property="og:title" content="Portfolio - Nduonyi Joseph">
+   <meta property="og:description" content="Frontend Developer Portfolio">
+   <meta property="og:image" content="./assets/dev_image.png">
+   <meta property="og:url" content="https://joseph-ndu.github.io/portfolio/">
+   <meta property="og:type" content="website">
+
+   <meta name="twitter:card" content="summary_large_image">
+   <meta name="twitter:title" content="Portfolio - Nduonyi Joseph">
+   <meta name="twitter:description" content="Frontend Developer Portfolio">
+   <meta name="twitter:image" content="./assets/dev_image.png">
+   <meta name="twitter:url" content="https://joseph-ndu.github.io/portfolio/">
+
    <link rel="stylesheet" href="./style/base.css">
    <link rel="stylesheet" href="./style/header.css">
    <link rel="stylesheet" href="./style/main.css">
+   <link rel="stylesheet" href="./style/main_utility.css">
    <link rel="stylesheet" href="./style/main_mobile.css">
+   <link rel="stylesheet" href="./style/aside.css">
    <link rel="stylesheet" href="./style/footer.css">
    <link rel="stylesheet" href="./style/animation.css">
+
    <script src="./script/variables.js" defer></script>
    <script type="module" src="./script/app.js"></script>
+   <script type="module" src="./script/ui.js"></script>
+   <script type="module" src="./script/event.js"></script>
 </head>
 
 <body>
@@ -23,7 +42,7 @@
          </p>
          <div id="brand_name">
             <h1>Joseph Nduonyi</h1>
-            <p>Frontend Developer</p>
+            <p class="dev_role deem">Frontend Developer</p>
          </div>
       </section>
 
@@ -32,9 +51,10 @@
          <nav><a href="#about">About</a></nav>
          <nav><a href="#skills">Skills</a></nav>
          <nav><a href="#projects">Projects</a></nav>
-         <nav><a href="#contact">Contact</a></nav>
+         <nav><a href="#contact" class="view_businessCard">Contact</a></nav>
       </section>
    </header>
+
    <main id="home">
       <section id="intro">
          <section id="intro_sec_one">
@@ -85,7 +105,8 @@
                   </a>
                </li>
                <li class="instagram">
-                  <a href="https://" target="_blank" rel="noopener noreferrer">
+                  <a href="https://www.instagram.com/jizzy.the.programmer?fqnt=NGQ0djU4d3VrMHFi&utm_source=qr"
+                     target="_blank" rel="noopener noreferrer">
                      <svg xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" height="23px"
                         width="23px" version="1.1" id="Layer_1" viewBox="0 0 551.034 551.034" xml:space="preserve">
                         <g id="XMLID_13_">
@@ -123,7 +144,8 @@
                   </a>
                </li>
                <li class="tiktok">
-                  <a href="https://" target="_blank" rel="noopener noreferrer">
+                  <a href="https://www.tiktok.com/@jizzy.the.programmer?_r=1&_t=ZS-9CbqgQc2eaP" target="_blank"
+                     rel="noopener noreferrer">
                      <svg xmlns="https://www.w3.org/2000/svg" class="icon" width="23px" height="23px"
                         fill="var(--font_color)" version="1.1" viewBox="0 0 1024 1024">
                         <path
@@ -132,7 +154,8 @@
                   </a>
                </li>
                <li class="facebook">
-                  <a href="https://" target="_blank" rel="noopener noreferrer">
+                  <a href="https://www.facebook.com/share/1KEoZoSjtW/?mibextid=wwXIfr" target="_blank"
+                     rel="noopener noreferrer">
                      <svg xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" height="23px"
                         width="23px" version="1.1" id="Layer_1" viewBox="0 0 408.788 408.788" xml:space="preserve">
                         <path style="fill:#475993;"
@@ -143,7 +166,8 @@
             </ul>
          </section>
          <section id="dev_image">
-            <img src="./assets/dev_image.png" alt="Image of the developer" draggable="false">
+            <img src="./assets/dev_image.png" alt="Image of the developer" width="200px" height="220px"
+               draggable="false">
          </section>
       </section>
 
@@ -151,7 +175,7 @@
          <section id="skill_intro">
             <h2>My Skills</h2>
             <p>A blend of modern technologies and tools.</p>
-            <button type="button">View All Skills
+            <button type="button" id="view_skills">View All Skills
                <svg xmlns="https://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="22px"
                   fill="var(--font_color)">
                   <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z" />
@@ -165,7 +189,7 @@
          <section id="project_intro">
             <h2>My Projects</h2>
             <p>Some of the projects I've worked on.</p>
-            <button type="button">View All Projects
+            <button type="button" id="view_all_projects">View All Projects
                <svg xmlns="https://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="22px"
                   fill="var(--font_color)">
                   <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z" />
@@ -177,7 +201,7 @@
 
       <section id="bio">
          <section id="about">
-            <img src="./assets/dev_image2.png" alt="Developer's Image" draggable="false">
+            <img src="./assets/dev_image2.png" alt="Developer's Image" width="200px" height="220px" draggable="false">
             <section>
                <h2>About</h2>
                <p>I'm a passionate developer on a journey to become a tech founder and entrepreneur. I love solving
@@ -228,6 +252,10 @@
       </section>
    </main>
 
+   <aside>
+      <button type="button" id="faq_button">FAQs</button>
+   </aside>
+
    <footer>
       <div id="logo_footer">
          <p class="logo logo_footer">
@@ -236,7 +264,7 @@
          <div class="brand_name">
             <h1>Joseph Nduonyi</h1>
             <p class="divider">|</p>
-            <p>Frontend Developer</p>
+            <p class="dev_role deem">Frontend Developer</p>
          </div>
       </div>
       <p>&copy; 2026 Joseph Nduonyi. All rights reserved.</p>
