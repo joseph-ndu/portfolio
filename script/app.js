@@ -242,7 +242,14 @@ export function create_businessCard(details) {
     svg.setAttribute("fill", "var(--font_color)");
     svg.setAttribute("viewBox", social_detail.viewBox);
 
-    if (i === 2) {
+    if (i === 1 || i === 0) {
+      path.setAttribute("d", social_detail.path);
+      svg.appendChild(path);
+
+      if (i === 1) {
+        path.style.fill = "#0077B7";
+      }
+    } else if (i === 2) {
       const group = document.createElementNS("http://www.w3.org/2000/svg", "g");
       group.setAttribute("id", "XMLID_13_");
 
@@ -251,9 +258,6 @@ export function create_businessCard(details) {
       // Append elements
       group.innerHTML = social_detail.group;
       svg.appendChild(group);
-    } else {
-      path.setAttribute("d", social_detail.path);
-      svg.appendChild(path);
     }
 
     list.appendChild(list_item);
